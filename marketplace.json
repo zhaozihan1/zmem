@@ -1,10 +1,44 @@
 {
-  "name": "zaxbyhub",
+  "name": "zmem",
+  "description": "Local-first memory system packaged for ZCode: tier-0 core memory, FTS5-backed recall, reflection-on-failure. No network calls, no API key required.",
+  "description_i18n": {
+    "en": "Local-first memory system packaged for ZCode: tier-0 core memory, FTS5-backed recall, reflection-on-failure. No network calls, no API key required.",
+    "zh-CN": "为 ZCode 打包的本地优先记忆系统：tier-0 核心记忆、FTS5 检索、失败反思。无网络调用、无需 API Key。"
+  },
+  "owner": {
+    "name": "zhaozihan1 (ZCode auto-install fork)",
+    "url": "https://github.com/zhaozihan1/zmem"
+  },
   "plugins": [
     {
       "name": "zmem",
-      "source": ".",
-      "version": "0.8.5"
+      "version": "0.8.5",
+      "description": "Multi-tier memory system for ZCode: always-on core memory, cross-session lessons with FTS5 recall, and reflection-on-failure. Local-first, zero cloud dependency.",
+      "description_i18n": {
+        "en": "Multi-tier memory system for ZCode: always-on core memory, cross-session lessons with FTS5 recall, and reflection-on-failure. Local-first, zero cloud dependency.",
+        "zh-CN": "ZCode 多层记忆系统：始终在线的核心记忆、跨会话的 FTS5 检索、失败反思。本地优先，零云依赖。"
+      },
+      "author": {
+        "name": "Brett (zaxbysauce)",
+        "url": "https://github.com/zaxbysauce/zmem"
+      },
+      "license": "MIT",
+      "category": "memory",
+      "keywords": [
+        "memory",
+        "recall",
+        "hermes",
+        "local-first",
+        "fts5",
+        "tier-0",
+        "reflection",
+        "sqlite"
+      ],
+      "source": {
+        "source": "git",
+        "url": "https://github.com/zhaozihan1/zmem.git",
+        "ref": "main"
+      }
     }
   ]
 }
